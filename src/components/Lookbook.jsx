@@ -30,7 +30,7 @@ export default function Lookbook() {
         style={{ x: ghostX }}
         className="display pointer-events-none absolute left-0 top-10 select-none whitespace-nowrap text-[9rem] italic text-blush sm:text-[14rem] lg:text-[20rem]"
       >
-        the lookbook — the lookbook
+        the lookbook · the lookbook
       </motion.p>
 
       <div className="relative mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
@@ -54,7 +54,7 @@ export default function Lookbook() {
         </div>
 
         {/* Asymmetric frames */}
-        <div className="mt-20 grid grid-cols-1 gap-y-20 md:grid-cols-12 md:gap-x-8 lg:mt-28">
+        <div className="mt-20 grid grid-cols-1 gap-y-14 md:grid-cols-12 md:gap-x-8 lg:mt-28">
           {LOOKBOOK.map((m, i) => (
             <Reveal
               key={m.id}

@@ -77,7 +77,7 @@ export default function Hero() {
 
         <h1 className="display max-w-[14ch] text-[clamp(3.1rem,9vw,8.4rem)] text-alabaster">
           {lines.map((l, k) => (
-            <span key={l} className="block overflow-hidden pb-[0.08em] -mb-[0.08em]">
+            <span key={l} className="block overflow-hidden pb-[0.2em] -mb-[0.14em] leading-[1.02]">
               <motion.span
                 className={`block ${k === 1 ? 'italic text-blush' : ''}`}
                 initial={{ y: '110%' }}

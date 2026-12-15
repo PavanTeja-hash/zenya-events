@@ -263,7 +263,7 @@ export default function WalkthroughDrawer() {
                           <span>150</span>
                         </div>
                         {form.guests > 120 && (
-                          <p className="mt-2 text-xs text-berry-deep">That’s above our ~120 comfort limit — we’ll talk through options.</p>
+                          <p className="mt-2 text-xs text-berry-deep">That’s above our ~120 comfort limit, so we’ll talk through options.</p>
                         )}
                       </div>
 

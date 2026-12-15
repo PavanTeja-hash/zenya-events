@@ -14,9 +14,10 @@ export default function Footer() {
     <footer id="visit" className="relative overflow-hidden bg-silk">
       <div className="relative">
         <ParallaxImage src={p(30)} alt="An evening stage lit with string lights at Zenya" aspect="aspect-[4/5] sm:aspect-[16/9] lg:aspect-[21/9]" speed={70} />
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-ink/10 via-ink/20 to-ink/65" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-ink/0 via-ink/35 to-ink/90" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-ink/70 via-ink/25 to-transparent" />
         <div className="absolute inset-x-0 bottom-0 mx-auto max-w-[1400px] px-5 pb-28 sm:px-8 lg:px-12 lg:pb-36">
-          <MaskedText className="display text-[3.1rem] text-alabaster sm:text-7xl lg:text-[6.2rem]" lines={['Come see it', <em key="c">before you book.</em>]} />
+          <MaskedText className="display text-[3.1rem] text-alabaster [text-shadow:0_2px_24px_rgba(36,17,23,0.55)] sm:text-7xl lg:text-[6.2rem]" lines={['Come see it', <em key="c">before you book.</em>]} />
         </div>
       </div>
 
@@ -38,7 +39,7 @@ export default function Footer() {
       {/* wordmark first, details below */}
       <div className="mx-auto max-w-[1400px] px-5 pt-[clamp(48px,7vw,96px)] sm:px-8 lg:px-12">
         <div className="text-center">
-          <div className="select-none text-berry"><Logo size={typeof window !== 'undefined' && window.innerWidth < 640 ? 84 : 150} sub={false} /></div>
+          <div className="select-none text-berry"><Logo size="clamp(7.5rem, 33vw, 27rem)" sub={false} className="pb-[0.26em]" /></div>
           <p className="eyebrow mt-3">Events &amp; Spaces · Since {VENUE.since}</p>
         </div>
 

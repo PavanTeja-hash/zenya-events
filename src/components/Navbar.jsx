@@ -43,7 +43,7 @@ export default function Navbar() {
         </a>
 
         {/* Desktop links */}
-        <ul className="hidden items-center gap-10 md:flex">
+        <ul className="ml-auto mr-8 hidden items-center gap-9 md:flex">
           {NAV_LINKS.map((l) => (
             <li key={l.href}>
               <a href={l.href} className={`text-link text-[0.85rem] ${light ? '!text-alabaster/90' : 'text-muted'}`}>

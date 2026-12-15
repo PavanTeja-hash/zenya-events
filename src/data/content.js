@@ -124,21 +124,22 @@ export const LOOKBOOK = [
   { id: 'lb-2', n: 13, alt: 'Pastel fairytale castle backdrop on the lawn', occasion: 'Birthday', caption: 'A castle, for one afternoon.', aspect: 'aspect-square', layout: 'md:col-span-4 md:col-start-8 md:mt-40', speed: -40 },
   { id: 'lb-3', n: 30, alt: 'Evening stage with warm string lights and white florals', occasion: 'Engagement', caption: 'The lights come on.', aspect: 'aspect-[3/4]', layout: 'md:col-span-4 md:col-start-2 md:-mt-16', speed: 60 },
   { id: 'lb-4', n: 44, alt: 'Round tables under hanging greenery in the covered dining', occasion: 'Dinner', caption: 'Dinner under the glass roof.', aspect: 'aspect-[5/4]', layout: 'md:col-span-6 md:col-start-7 md:mt-12', speed: -60 },
-  { id: 'lb-5', n: 7, alt: 'Pink and orange canopy over a mehendi seating area', occasion: 'Mehendi', caption: 'Colour, overhead.', aspect: 'aspect-[4/5]', layout: 'md:col-span-4 md:col-start-4 md:-mt-8', speed: 50 },
+  { id: 'lb-5', n: 7, alt: 'Pink and orange canopy over a mehendi seating area', occasion: 'Mehendi', caption: 'Colour, overhead.', aspect: 'aspect-[4/5]', layout: 'md:col-span-4 md:col-start-2 md:-mt-8', speed: 50 },
+  { id: 'lb-6', n: 62, alt: 'White and marigold floral frame with brass urlis on a wooden deck', occasion: 'Haldi', caption: 'Flowers, water and brass.', aspect: 'aspect-[4/5]', layout: 'md:col-span-5 md:col-start-7 md:mt-16', speed: -50 },
 ].map((m) => ({ ...m, src: p(m.n) }));
 
 /* ------------------------------------------------------------------ */
 /* Good to know (from the venue's listing)                             */
 /* ------------------------------------------------------------------ */
 export const POLICIES = [
-  { k: 'Catering', v: 'Bring your caterer or pick from the panel. A service kitchen is there for heating and plating; cooking on site is not allowed.' },
-  { k: 'Decor', v: 'Outside decorators are welcome. The stage walls and lawn take any theme.' },
-  { k: 'Drinks', v: 'No in-house bar. Outside alcohol is permitted.' },
-  { k: 'Music', v: 'A sound system with microphones is included. Bring your own DJ if you like.' },
-  { k: 'Team', v: 'In-house staff on the day: a manager and housekeeping to keep things running.' },
-  { k: 'Parking', v: 'Sufficient parking for your guests.' },
-  { k: 'Stay', v: 'One room on the property for getting ready or resting.' },
-  { k: 'Rental', v: 'From ₹50,000 per function, taxes extra. Quotes vary with date and guest count.' },
+  { k: 'Catering', n: 61, v: 'Bring your caterer or pick from the panel. A service kitchen is there for heating and plating; cooking on site is not allowed.' },
+  { k: 'Decor', n: 4, v: 'Outside decorators are welcome. The stage walls and lawn take any theme.' },
+  { k: 'Drinks', n: 44, v: 'No in-house bar. Outside alcohol is permitted.' },
+  { k: 'Music', n: 30, v: 'A sound system with microphones is included. Bring your own DJ if you like.' },
+  { k: 'Team', n: 115, v: 'In-house staff on the day: a manager and housekeeping to keep things running.' },
+  { k: 'Parking', n: 72, v: 'Sufficient parking for your guests.' },
+  { k: 'Stay', n: 1, v: 'One room on the property for getting ready or resting.' },
+  { k: 'Rental', n: 133, v: 'From ₹50,000 per function, taxes extra. Quotes vary with date and guest count.' },
 ];
 
 /* ------------------------------------------------------------------ */
