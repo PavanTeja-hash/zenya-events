@@ -52,10 +52,10 @@ export default function Loader() {
       return;
     }
     document.documentElement.style.overflow = 'hidden';
-    const t1 = setTimeout(() => setStage('untie'), 1250);
-    const t2 = setTimeout(() => setStage('open'), 1850);
-    const t3 = setTimeout(() => window.dispatchEvent(new Event('zenya:ready')), 2350);
-    const t4 = setTimeout(() => { setStage('gone'); document.documentElement.style.overflow = ''; }, 3300);
+    const t1 = setTimeout(() => setStage('untie'), 2200);
+    const t2 = setTimeout(() => setStage('open'), 2800);
+    const t3 = setTimeout(() => window.dispatchEvent(new Event('zenya:ready')), 3300);
+    const t4 = setTimeout(() => { setStage('gone'); document.documentElement.style.overflow = ''; }, 4250);
     return () => { [t1, t2, t3, t4].forEach(clearTimeout); document.documentElement.style.overflow = ''; };
   }, [reduce]);
 
@@ -125,7 +125,7 @@ export default function Loader() {
           <motion.div
             className="absolute inset-x-0 top-[calc(50%+clamp(70px,10vw,120px))] flex justify-center text-center"
             initial={{ opacity: 0, y: 14 }}
-            animate={stage === 'shut' ? { opacity: 1, y: 0, transition: { delay: 0.7, duration: 0.8, ease: E } } : { opacity: 0, y: -10, transition: { duration: 0.4 } }}
+            animate={stage !== 'open' ? { opacity: 1, y: 0, transition: { delay: 0.3, duration: 0.7, ease: E } } : { opacity: 0, y: -10, transition: { duration: 0.5, ease: E } }}
           >
             <Logo size={64} className="text-ink" subClass="text-ink/70" />
           </motion.div>
